@@ -1,0 +1,123 @@
+---
+author: "Windows 35inchNEW original / converted by Codex"
+
+display:
+  DISPLAY_SIZE: '3.5"'
+  DISPLAY_ORIENTATION: landscape
+  DISPLAY_RGB_LED: 255, 210, 49
+
+static_images:
+  BACKGROUND:
+    PATH: background.png
+    X: 0
+    Y: 0
+    WIDTH: 480
+    HEIGHT: 320
+
+STATS:
+  CPU:
+    PERCENTAGE:
+      INTERVAL: 1
+      TEXT:
+        SHOW: True
+        SHOW_UNIT: True
+        X: 69
+        Y: 240
+        WIDTH: 72
+        HEIGHT: 38
+        FONT: geforce/GeForce-Bold.ttf
+        FONT_SIZE: 30
+        FONT_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+  GPU:
+    INTERVAL: 1
+    PERCENTAGE:
+      TEXT:
+        SHOW: True
+        SHOW_UNIT: True
+        X: 415
+        Y: 240
+        WIDTH: 64
+        HEIGHT: 38
+        FONT: geforce/GeForce-Bold.ttf
+        FONT_SIZE: 30
+        FONT_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+    TEMPERATURE:
+      GRAPH:
+        SHOW: True
+        X: 30
+        Y: 144
+        WIDTH: 78
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 0, 255, 255
+        BAR_OUTLINE: False
+        BACKGROUND_COLOR: 0, 0, 0
+  MEMORY:
+    INTERVAL: 5
+    VIRTUAL:
+      PERCENT_TEXT:
+        SHOW: True
+        SHOW_UNIT: True
+        X: 69
+        Y: 276
+        WIDTH: 72
+        HEIGHT: 38
+        FONT: geforce/GeForce-Bold.ttf
+        FONT_SIZE: 30
+        FONT_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+  DISK:
+    INTERVAL: 10
+    USED:
+      PERCENT_TEXT:
+        SHOW: True
+        SHOW_UNIT: True
+        X: 415
+        Y: 276
+        WIDTH: 64
+        HEIGHT: 38
+        FONT: geforce/GeForce-Bold.ttf
+        FONT_SIZE: 30
+        FONT_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+      GRAPH:
+        SHOW: True
+        X: 30
+        Y: 101
+        WIDTH: 78
+        HEIGHT: 13
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 0, 255, 255
+        BAR_OUTLINE: False
+        BACKGROUND_COLOR: 0, 0, 0
+  DATE:
+    INTERVAL: 1
+    HOUR:
+      TEXT:
+        SHOW: True
+        FORMAT: short
+        X: 398
+        Y: 199
+        WIDTH: 78
+        HEIGHT: 30
+        FONT: geforce/GeForce-Bold.ttf
+        FONT_SIZE: 24
+        FONT_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+  CUSTOM:
+    INTERVAL: 1
+    AudioVolume:
+      TEXT:
+        SHOW: True
+        X: 62
+        Y: 199
+        WIDTH: 76
+        HEIGHT: 30
+        FONT: geforce/GeForce-Bold.ttf
+        FONT_SIZE: 24
+        FONT_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
